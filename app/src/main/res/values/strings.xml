@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Miles to kilometres</string>
+    <string name="title">Miles to kilometres</string>
+    <string name="miles_label">Miles</string>
+</resources>
